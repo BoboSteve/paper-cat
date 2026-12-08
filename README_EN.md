@@ -158,12 +158,12 @@ Packs for medicine (PubMed / medRxiv) and social sciences (SSRN / CSSCI) are pla
 
 Claude Code, Codex, Huawei Cloud CodeArts (`install_skill.py --target .codeartsdoer/skills`) and any other agent that reads `SKILL.md` (`install_skill.py --target <skills folder>`); the same Skill follows the open Agent Skills format and can be published to the Xiaohongshu Skill marketplace for agents to call. Windows, macOS, Linux. The scripts use only the Python standard library (verified on Python 3.9+); `pip install pymupdf` is recommended for PDF text in deep mode.
 
-<p align="center"><img src="assets/tested-on-windows.svg" width="200" alt="PaperCat holding an empty wallet: tested on Windows only"></p>
+<p align="center"><img src="assets/tested-on-windows.svg" width="200" alt="PaperCat holding an empty wallet: tested on Windows and macOS"></p>
 
 > **A small confession about platforms 😅**<br>
-> Limited both **physically** (the author owns exactly one Windows machine) and **financially** (a moth just flew out of the wallet), the full workflow has so far been tested end to end on Windows only. macOS and Linux are supported in theory (paths, encodings and process handling are all written to be cross-platform), so they should be fine～<br>
-> **Mac platform testing confirmed**: BoboSteve successfully ran the quick search and deep search workflows on macOS, confirming cross-platform compatibility.<br>
-> If you get it running on a Mac or Linux box, or it blows up on you, please tell the author: you'd be this project's first cross-platform tester 🎖️
+> Limited both **physically** (the author owns exactly one Windows machine) and **financially** (a moth just flew out of the wallet), the full workflow was tested end to end on Windows.<br>
+> 🎖️ **Our first cross-platform tester, [@BoboSteve](https://github.com/BoboSteve)**, ran it on macOS (Apple M3 Pro, Python 3.11): the quick digest end to end, and deep search through downloading and extracting full text. A bug was caught along the way (a brief with no inclusion / exclusion criteria was rejected) and is now fixed.<br>
+> Linux is still supported in theory only (paths, encodings and process handling are written to be cross-platform). If you get it running on Linux, or it blows up on you, please tell the author～
 
 ---
 

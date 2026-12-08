@@ -158,12 +158,12 @@ python scripts/doctor.py                            # 1 秒自检：告诉你现
 
 Claude Code、Codex、华为云码道（CodeArts，`install_skill.py --target .codeartsdoer/skills`），以及其他读取 `SKILL.md` 的 Agent（`install_skill.py --target <skills 目录>`）；同一份 Skill 也遵循 Agent Skills 开放格式，可发布到小红书 Skill 市场供智能体调用。Windows、macOS、Linux。脚本只依赖 Python 标准库（Python 3.9 起实测可用）；深度模式抽取 PDF 文本建议 `pip install pymupdf`。
 
-<p align="center"><img src="assets/tested-on-windows.svg" width="200" alt="捧着空钱包的论文喵：仅 Windows 实测"></p>
+<p align="center"><img src="assets/tested-on-windows.svg" width="200" alt="捧着空钱包的论文喵：Windows / macOS 实测"></p>
 
 > **关于三平台的小小坦白 😅**<br>
-> 因为作者受到**物理**（手边只有一台 Windows）和**经济**（钱包里飞出了一只蛾子）的双重限制，目前完整流程只在 Windows 上实测过。macOS 和 Linux 已经做了理论上的适配（路径、编码、进程管理都按跨平台写的），按理说应该没什么问题～<br>
-> **Mac 平台测试确认**：BoboSteve 在 macOS 上成功运行了速览流程和深度检索流程，证明了跨平台兼容性。<br>
-> 如果你在 Mac 或 Linux 上跑通了，或者不幸翻车了，都欢迎告诉作者，你就是这个项目的第一位跨平台测试官 🎖️
+> 因为作者受到**物理**（手边只有一台 Windows）和**经济**（钱包里飞出了一只蛾子）的双重限制，完整流程是在 Windows 上实测的。<br>
+> 🎖️ **第一位跨平台测试官 [@BoboSteve](https://github.com/BoboSteve)** 在 macOS（Apple M3 Pro，Python 3.11）上实测：速览完整跑通，深度检索跑通到下载并抽取全文，还顺手抓到一个 bug（不填纳入 / 排除标准会报错，已修复）。<br>
+> Linux 目前还是理论适配（路径、编码、进程管理都按跨平台写的）。如果你在 Linux 上跑通了，或者不幸翻车了，都欢迎告诉作者～
 
 ---
 

@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" width="240" height="200" role="img" aria-label="一只捧着空钱包的小猫：只在 Windows 上测过">
-  <title>只在 Windows 上测过的小猫</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" width="240" height="200" role="img" aria-label="一只捧着空钱包的小猫：Windows 和 macOS 已实测">
+  <title>Windows 和 macOS 已实测的小猫</title>
   <!-- ears -->
   <path d="M62 70 L74 28 L100 58 Z" fill="#f7c58b" stroke="#6b4a2b" stroke-width="3" stroke-linejoin="round"/>
   <path d="M178 70 L166 28 L140 58 Z" fill="#f7c58b" stroke="#6b4a2b" stroke-width="3" stroke-linejoin="round"/>
@@ -33,5 +33,5 @@
     <rect x="0" y="0" width="22" height="22" fill="#4fc3f7"/>
     <path d="M0 11 h22 M11 0 v22" stroke="#fff" stroke-width="2.5"/>
   </g>
-  <text x="120" y="194" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#6b4a2b">仅 Windows 实测 · 其余靠理论 ✨</text>
+  <text x="120" y="194" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#6b4a2b">Win · Mac 已实测 · Linux 靠理论 ✨</text>
 </svg>

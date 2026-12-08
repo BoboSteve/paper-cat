@@ -1,0 +1,16 @@
+# never commit caches, local settings, secrets or run outputs
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+runtime.local.json
+.env
+.env.*
+cookies*.json
+*.part
+*.tmp
+*.log
+# test / task output folders (keep them on your machine)
+test_*/
+tasks/
+searches/

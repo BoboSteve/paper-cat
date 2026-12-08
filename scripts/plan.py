@@ -52,7 +52,9 @@ def main():
     parser.add_argument("--out", required=True)
     args = parser.parse_args()
     brief = json.loads(Path(args.brief).read_text(encoding="utf-8-sig"))
-    missing = [key for key in REQUIRED_BRIEF if key not in brief]
+    # Criteria lists may be empty ("no exclusion criteria"); the topic, description and window may not.
+    missing = [key for key in REQUIRED_BRIEF if key not in brief
+               or (key not in ("inclusion", "exclusion") and not str(brief[key] or "").strip())]
     if missing:
         parser.error("brief missing fields: " + ", ".join(missing))
     queries = [

@@ -105,7 +105,7 @@ def cmd_plan(args, task):
                            "text_path": record.get("text_path")})
     folder = task / "reading"
     folder.mkdir(exist_ok=True)
-    as_list = lambda value: "\n".join(f"- {x}" for x in (value if isinstance(value, list) else [value]))  # noqa: E731
+    as_list = lambda value: "\n".join(f"- {x}" for x in (value if isinstance(value, list) else [value]) if x) or "- (none)"  # noqa: E731
     (folder / "INSTRUCTIONS.md").write_text(INSTRUCTIONS.format(
         topic=plan.get("topic", ""), description=plan.get("topic_description", ""),
         inclusion=as_list(plan.get("inclusion", "")), exclusion=as_list(plan.get("exclusion", "")),

@@ -167,8 +167,8 @@ def stage_init(args, task):
         f"**主题**：{plan['topic']}", "", f"**主题描述**：{plan['topic_description']}", "",
         f"**目标论文画像**：{plan.get('desired_paper_profile') or '（未填写，建议补充）'}", "",
         f"**时间窗**：{plan['time_window']}  → 解析为 {plan.get('time_window_range')}", "",
-        "**纳入标准**：", *[f"- {item}" for item in _as_list(plan["inclusion"])], "",
-        "**排除标准**：", *[f"- {item}" for item in _as_list(plan["exclusion"])], "",
+        "**纳入标准**：", *([f"- {item}" for item in _as_list(plan["inclusion"]) if item] or ["- （未设置）"]), "",
+        "**排除标准**：", *([f"- {item}" for item in _as_list(plan["exclusion"]) if item] or ["- （未设置）"]), "",
         f"**路径**：{plan['path']}　**检索规模**：{TIER_LABEL.get(plan['tier'], plan['tier'])}　**全文阅读量 K**：{plan['jev']['selected_k']}　"
         f"**会议轨道**：{plan['track_policy']}（main_only 只收主会；include_findings 同时收 Findings）", "",
         "**检索式**（由概念组自动生成：组内同义词 OR、组间 AND）：", *[f"- `{q['query_id']}` {q['query']}（{q['sources']}；{_caps(q)}）" for q in queries], "",
